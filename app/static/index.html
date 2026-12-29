@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Cup AI Predictor</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="bg-layer"></div>
+    <div class="container">
+        <header>
+            <h1>World Cup <span>AI Predictor</span></h1>
+            <p>Predict match outcomes using Poisson Regression, Elo Ratings, and Real-time News Analysis.</p>
+        </header>
+
+        <div class="fixtures-bar glass-panel" id="fixturesBar">
+            <h3>Upcoming Real-World Fixtures</h3>
+            <div class="fixtures-list" id="fixturesList">
+                <div class="loading-text">Searching web for upcoming World Cup matches...</div>
+            </div>
+        </div>
+
+        <main>
+            <section class="match-setup glass-panel">
+                <div class="setup-header">
+                    <h2>Simulate a Match</h2>
+                    <div class="mode-toggle-container">
+                        <span class="mode-label" id="modeLabel">AI Auto-Analyze</span>
+                        <label class="switch">
+                            <input type="checkbox" id="modeToggle" checked>
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                </div>
+                <div class="teams-container">
+                    <div class="team-card">
+                        <h3>Team A</h3>
+                        <select id="teamASelect"></select>
+                        <div class="modifiers">
+                            <label>Morale Modifier: <span id="teamAMoraleVal">1.0</span></label>
+                            <input type="range" id="teamAMorale" min="0.5" max="1.5" step="0.1" value="1.0">
+                            
+                            <label>Attack Modifier: <span id="teamAAtkVal">1.0</span></label>
+                            <input type="range" id="teamAAtk" min="0.5" max="1.5" step="0.1" value="1.0">
+                            
+                            <label>Defense Modifier: <span id="teamADefVal">1.0</span></label>
+                            <input type="range" id="teamADef" min="0.5" max="1.5" step="0.1" value="1.0">
+                        </div>
+                    </div>
+
+                    <div class="vs-badge">VS</div>
+
+                    <div class="team-card">
+                        <h3>Team B</h3>
+                        <select id="teamBSelect"></select>
+                        <div class="modifiers">
+                            <label>Morale Modifier: <span id="teamBMoraleVal">1.0</span></label>
+                            <input type="range" id="teamBMorale" min="0.5" max="1.5" step="0.1" value="1.0">
+                            
+                            <label>Attack Modifier: <span id="teamBAtkVal">1.0</span></label>
+                            <input type="range" id="teamBAtk" min="0.5" max="1.5" step="0.1" value="1.0">
+                            
+                            <label>Defense Modifier: <span id="teamBDefVal">1.0</span></label>
+                            <input type="range" id="teamBDef" min="0.5" max="1.5" step="0.1" value="1.0">
+                        </div>
+                    </div>
+                </div>
+                
+                <button id="predictBtn" class="primary-btn">Predict Outcome</button>
+            </section>
+
+            <section class="squad-selectors glass-panel" id="squadsSection">
+                <h2>Interactive Squad Lineups</h2>
+                <p style="color: var(--text-muted); margin-bottom: 1.5rem; font-size: 0.95rem;">
+                    Examine rosters and mark players as active/injured. The system will dynamically recalculate attack and defense ratings to update predictions.
+                </p>
+                <div class="squads-container">
+                    <!-- Team A Squad -->
+                    <div class="squad-panel">
+                        <h3 class="panel-title-row">
+                            <span><span id="squadTeamATitle">Team A</span> Squad</span>
+                            <button class="refresh-squad-btn" id="refreshTeamABtn" title="Refresh Live Squad from Wikipedia">
+                                <svg class="refresh-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/>
+                                </svg>
+                            </button>
+                        </h3>
+                        <div class="squad-ratings-display">
+                            <div>Ovr: <strong id="teamAOverallRating">70</strong></div>
+                            <div>Atk: <strong id="teamAAtkRating">70</strong></div>
+                            <div>Mid: <strong id="teamAMidRating">70</strong></div>
+                            <div>Def: <strong id="teamADefRating">70</strong></div>
+                            <div>GK: <strong id="teamAGkRating">70</strong></div>
+                            <div>Spd: <strong id="teamASpdRating">70</strong></div>
+                            <div>Pas: <strong id="teamAPasRating">70</strong></div>
+                            <div>GKS: <strong id="teamAGksRating">70</strong></div>
+                        </div>
+                        <div class="player-list-scroll">
+                            <div class="squad-loading-overlay hidden" id="teamALoadingOverlay">
+                                <div class="spinner"></div>
+                                <span style="font-weight: bold; font-size: 0.75rem; letter-spacing: 1px;">REFRESHING LIVE ROSTER...</span>
+                            </div>
+                            <table class="player-table" id="teamAPlayerTable">
+                                <thead>
+                                    <tr>
+                                        <th>Player</th>
+                                        <th>Pos</th>
+                                        <th>Ovr</th>
+                                        <th style="text-align: center;">Active</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="teamAPlayerList">
+                                    <!-- Rendered dynamically -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Team B Squad -->
+                    <div class="squad-panel">
+                        <h3 class="panel-title-row">
+                            <span><span id="squadTeamBTitle">Team B</span> Squad</span>
+                            <button class="refresh-squad-btn" id="refreshTeamBBtn" title="Refresh Live Squad from Wikipedia">
+                                <svg class="refresh-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/>
+                                </svg>
+                            </button>
+                        </h3>
+                        <div class="squad-ratings-display">
+                            <div>Ovr: <strong id="teamBOverallRating">70</strong></div>
+                            <div>Atk: <strong id="teamBAtkRating">70</strong></div>
+                            <div>Mid: <strong id="teamBMidRating">70</strong></div>
+                            <div>Def: <strong id="teamBDefRating">70</strong></div>
+                            <div>GK: <strong id="teamBGkRating">70</strong></div>
+                            <div>Spd: <strong id="teamBSpdRating">70</strong></div>
+                            <div>Pas: <strong id="teamBPasRating">70</strong></div>
+                            <div>GKS: <strong id="teamBGksRating">70</strong></div>
+                        </div>
+                        <div class="player-list-scroll">
+                            <div class="squad-loading-overlay hidden" id="teamBLoadingOverlay">
+                                <div class="spinner"></div>
+                                <span style="font-weight: bold; font-size: 0.75rem; letter-spacing: 1px;">REFRESHING LIVE ROSTER...</span>
+                            </div>
+                            <table class="player-table" id="teamBPlayerTable">
+                                <thead>
+                                    <tr>
+                                        <th>Player</th>
+                                        <th>Pos</th>
+                                        <th>Ovr</th>
+                                        <th style="text-align: center;">Active</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="teamBPlayerList">
+                                    <!-- Rendered dynamically -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="results glass-panel hidden" id="resultsSection">
+                <h2>Prediction Results</h2>
+                
+                <div class="venue-weather-badge hidden" id="resVenueWeather">
+                    <span class="venue-icon">🏟️</span>
+                    <span id="resVenueText">SoFi Stadium</span>
+                    <span class="weather-separator">&bull;</span>
+                    <span class="weather-icon">☀️</span>
+                    <span id="resWeatherText">22°C Sunny (Altitude: 30m)</span>
+                </div>
+
+                <div class="score-display">
+                    <div class="team-score" id="resTeamA">ARG</div>
+                    <div class="score-text" id="resScore">2 - 1</div>
+                    <div class="team-score" id="resTeamB">FRA</div>
+                </div>
+                
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <h4>Win Prob (Team A)</h4>
+                        <div class="progress-bar"><div class="fill a-fill" id="probA"></div></div>
+                        <span id="probAText">0%</span>
+                    </div>
+                    <div class="stat-box">
+                        <h4>Draw Prob</h4>
+                        <div class="progress-bar"><div class="fill draw-fill" id="probDraw"></div></div>
+                        <span id="probDrawText">0%</span>
+                    </div>
+                    <div class="stat-box">
+                        <h4>Win Prob (Team B)</h4>
+                        <div class="progress-bar"><div class="fill b-fill" id="probB"></div></div>
+                        <span id="probBText">0%</span>
+                    </div>
+                </div>
+
+                <div class="first-goal-section" style="margin-top: 2rem; border-top: 1px solid var(--glass-border); padding-top: 1.5rem;">
+                    <h3 style="margin-bottom: 1rem;">First Team to Score Prediction</h3>
+                    <div class="stats-grid">
+                        <div class="stat-box">
+                            <h4 id="firstGoalTeamATitle">Team A Scores First</h4>
+                            <div class="progress-bar"><div class="fill a-fill" id="probFirstA"></div></div>
+                            <span id="probFirstAText">0%</span>
+                        </div>
+                        <div class="stat-box">
+                            <h4>No Goal (0-0)</h4>
+                            <div class="progress-bar"><div class="fill draw-fill" id="probNoGoal"></div></div>
+                            <span id="probNoGoalText">0%</span>
+                        </div>
+                        <div class="stat-box">
+                            <h4 id="firstGoalTeamBTitle">Team B Scores First</h4>
+                            <div class="progress-bar"><div class="fill b-fill" id="probFirstB"></div></div>
+                            <span id="probFirstBText">0%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ai-insights">
+                    <h3>AI Context Analysis</h3>
+                    <div class="insight-box">
+                        <strong>Team A Context:</strong>
+                        <p id="contextA">Loading...</p>
+                    </div>
+                    <div class="insight-box">
+                        <strong>Team B Context:</strong>
+                        <p id="contextB">Loading...</p>
+                    </div>
+                </div>
+
+                <div class="web-predictions-insights hidden" id="webPredictionsInsights">
+                    <h3>Popular Web Predictions</h3>
+                    <div class="web-scores-grid" id="webScoresGrid">
+                        <!-- Populated dynamically -->
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="/static/js/app.js?v=1.0.2"></script>
+</body>
+</html>

@@ -1,0 +1,602 @@
+{
+  "Argentina": {
+    "attack": 81.7,
+    "midfield": 80.2,
+    "defense": 75.5,
+    "goalkeeping": 84,
+    "overall": 82.9,
+    "speed": 75.7,
+    "passing": 72.4,
+    "gk_save": 84.0
+  },
+  "France": {
+    "attack": 82.3,
+    "midfield": 77.5,
+    "defense": 78.8,
+    "goalkeeping": 84,
+    "overall": 84.0,
+    "speed": 80.9,
+    "passing": 68.9,
+    "gk_save": 74.5
+  },
+  "Brazil": {
+    "attack": 86.3,
+    "midfield": 85.5,
+    "defense": 84.8,
+    "goalkeeping": 89,
+    "overall": 86.5,
+    "speed": 76.9,
+    "passing": 74.2,
+    "gk_save": 87.5
+  },
+  "England": {
+    "attack": 88.0,
+    "midfield": 85.0,
+    "defense": 85.0,
+    "goalkeeping": 83,
+    "overall": 85.8,
+    "speed": 81.0,
+    "passing": 79.5,
+    "gk_save": 82.5
+  },
+  "Spain": {
+    "attack": 85.0,
+    "midfield": 86.0,
+    "defense": 86.2,
+    "goalkeeping": 84,
+    "overall": 86.0,
+    "speed": 72.1,
+    "passing": 80.1,
+    "gk_save": 86.5
+  },
+  "Germany": {
+    "attack": 83.5,
+    "midfield": 87.8,
+    "defense": 84.0,
+    "goalkeeping": 90,
+    "overall": 86.9,
+    "speed": 72.5,
+    "passing": 79.1,
+    "gk_save": 88.0
+  },
+  "Portugal": {
+    "attack": 86.0,
+    "midfield": 84.5,
+    "defense": 85.2,
+    "goalkeeping": 82,
+    "overall": 85.2,
+    "speed": 78.7,
+    "passing": 80.2,
+    "gk_save": 85.0
+  },
+  "Italy": {
+    "attack": 85.3,
+    "midfield": 84.5,
+    "defense": 84.2,
+    "goalkeeping": 89,
+    "overall": 85.3,
+    "speed": 74.6,
+    "passing": 74.4,
+    "gk_save": 90.5
+  },
+  "Netherlands": {
+    "attack": 83.0,
+    "midfield": 83.5,
+    "defense": 85.2,
+    "goalkeeping": 81,
+    "overall": 84.1,
+    "speed": 73.9,
+    "passing": 73.6,
+    "gk_save": 80.0
+  },
+  "United States": {
+    "attack": 76.3,
+    "midfield": 76.5,
+    "defense": 75.8,
+    "goalkeeping": 77,
+    "overall": 76.7,
+    "speed": 81.6,
+    "passing": 66.1,
+    "gk_save": 80.5
+  },
+  "Mexico": {
+    "attack": 82.3,
+    "midfield": 79.5,
+    "defense": 76.8,
+    "goalkeeping": 80,
+    "overall": 79.9,
+    "speed": 78.3,
+    "passing": 70.0,
+    "gk_save": 81.0
+  },
+  "Japan": {
+    "attack": 75.0,
+    "midfield": 77.8,
+    "defense": 74.2,
+    "goalkeeping": 73,
+    "overall": 76.3,
+    "speed": 74.9,
+    "passing": 68.8,
+    "gk_save": 72.5
+  },
+  "Morocco": {
+    "attack": 81.7,
+    "midfield": 76.2,
+    "defense": 81.2,
+    "goalkeeping": 82,
+    "overall": 80.5,
+    "speed": 71.7,
+    "passing": 70.6,
+    "gk_save": 83.0
+  },
+  "Senegal": {
+    "attack": 81.3,
+    "midfield": 78.0,
+    "defense": 79.5,
+    "goalkeeping": 83,
+    "overall": 80.1,
+    "speed": 79.4,
+    "passing": 62.8,
+    "gk_save": 83.5
+  },
+  "South Korea": {
+    "attack": 75.0,
+    "midfield": 77.5,
+    "defense": 73.0,
+    "goalkeeping": 75,
+    "overall": 75.5,
+    "speed": 76.3,
+    "passing": 67.4,
+    "gk_save": 78.5
+  },
+  "Canada": {
+    "attack": 75.3,
+    "midfield": 74.2,
+    "defense": 72.8,
+    "goalkeeping": 76,
+    "overall": 75.1,
+    "speed": 67.1,
+    "passing": 65.6,
+    "gk_save": 75.5
+  },
+  "Bosnia and Herzegovina": {
+    "attack": 77.0,
+    "midfield": 73.0,
+    "defense": 74.2,
+    "goalkeeping": 74,
+    "overall": 74.9,
+    "speed": 72.1,
+    "passing": 67.8,
+    "gk_save": 65.5
+  },
+  "Croatia": {
+    "attack": 79.0,
+    "midfield": 84.0,
+    "defense": 78.2,
+    "goalkeeping": 82,
+    "overall": 82.0,
+    "speed": 68.6,
+    "passing": 75.4,
+    "gk_save": 83.0
+  },
+  "Belgium": {
+    "attack": 85.7,
+    "midfield": 85.5,
+    "defense": 80.8,
+    "goalkeeping": 89,
+    "overall": 85.4,
+    "speed": 77.3,
+    "passing": 77.2,
+    "gk_save": 86.0
+  },
+  "Uruguay": {
+    "attack": 84.3,
+    "midfield": 80.5,
+    "defense": 81.2,
+    "goalkeeping": 80,
+    "overall": 82.1,
+    "speed": 72.4,
+    "passing": 69.4,
+    "gk_save": 78.5
+  },
+  "Colombia": {
+    "attack": 82.0,
+    "midfield": 78.8,
+    "defense": 80.0,
+    "goalkeeping": 79,
+    "overall": 80.3,
+    "speed": 76.1,
+    "passing": 69.4,
+    "gk_save": 83.0
+  },
+  "Switzerland": {
+    "attack": 72.5,
+    "midfield": 76.8,
+    "defense": 74.2,
+    "goalkeeping": 79,
+    "overall": 76.7,
+    "speed": 71.5,
+    "passing": 70.1,
+    "gk_save": 81.5
+  },
+  "Denmark": {
+    "attack": 77.7,
+    "midfield": 80.8,
+    "defense": 80.2,
+    "goalkeeping": 85,
+    "overall": 80.5,
+    "speed": 73.9,
+    "passing": 72.6,
+    "gk_save": 87.0
+  },
+  "Ukraine": {
+    "attack": 78.7,
+    "midfield": 79.0,
+    "defense": 76.2,
+    "goalkeeping": 75,
+    "overall": 78.2,
+    "speed": 74.6,
+    "passing": 69.6,
+    "gk_save": 72.5
+  },
+  "Poland": {
+    "attack": 83.0,
+    "midfield": 77.5,
+    "defense": 75.2,
+    "goalkeeping": 87,
+    "overall": 80.5,
+    "speed": 71.9,
+    "passing": 69.1,
+    "gk_save": 87.0
+  },
+  "Scotland": {
+    "attack": 74.7,
+    "midfield": 77.5,
+    "defense": 79.2,
+    "goalkeeping": 77,
+    "overall": 77.7,
+    "speed": 74.1,
+    "passing": 69.8,
+    "gk_save": 78.0
+  },
+  "Austria": {
+    "attack": 79.0,
+    "midfield": 80.8,
+    "defense": 80.2,
+    "goalkeeping": 74,
+    "overall": 80.1,
+    "speed": 70.5,
+    "passing": 74.0,
+    "gk_save": 76.0
+  },
+  "Turkey": {
+    "attack": 78.0,
+    "midfield": 77.8,
+    "defense": 78.2,
+    "goalkeeping": 79,
+    "overall": 78.5,
+    "speed": 71.9,
+    "passing": 67.5,
+    "gk_save": 81.0
+  },
+  "Serbia": {
+    "attack": 80.3,
+    "midfield": 81.8,
+    "defense": 76.3,
+    "goalkeeping": 80,
+    "overall": 80.3,
+    "speed": 70.1,
+    "passing": 71.9,
+    "gk_save": 79.0
+  },
+  "Hungary": {
+    "attack": 70.7,
+    "midfield": 74.5,
+    "defense": 75.5,
+    "goalkeeping": 85,
+    "overall": 75.4,
+    "speed": 69.1,
+    "passing": 63.5,
+    "gk_save": 85.5
+  },
+  "Sweden": {
+    "attack": 82.3,
+    "midfield": 77.2,
+    "defense": 76.2,
+    "goalkeeping": 76,
+    "overall": 78.6,
+    "speed": 73.3,
+    "passing": 68.8,
+    "gk_save": 77.0
+  },
+  "Chile": {
+    "attack": 76.7,
+    "midfield": 78.2,
+    "defense": 75.5,
+    "goalkeeping": 79,
+    "overall": 77.5,
+    "speed": 74.9,
+    "passing": 70.1,
+    "gk_save": 81.0
+  },
+  "Peru": {
+    "attack": 74.0,
+    "midfield": 76.8,
+    "defense": 74.5,
+    "goalkeeping": 74,
+    "overall": 75.5,
+    "speed": 76.6,
+    "passing": 67.9,
+    "gk_save": 75.0
+  },
+  "Ecuador": {
+    "attack": 76.0,
+    "midfield": 75.0,
+    "defense": 73.5,
+    "goalkeeping": 71,
+    "overall": 75.1,
+    "speed": 80.6,
+    "passing": 66.1,
+    "gk_save": 73.0
+  },
+  "Australia": {
+    "attack": 72.3,
+    "midfield": 73.5,
+    "defense": 72.0,
+    "goalkeeping": 77,
+    "overall": 73.5,
+    "speed": 76.7,
+    "passing": 65.9,
+    "gk_save": 78.0
+  },
+  "Iran": {
+    "attack": 75.3,
+    "midfield": 68.8,
+    "defense": 70.0,
+    "goalkeeping": 73,
+    "overall": 72.4,
+    "speed": 69.0,
+    "passing": 63.5,
+    "gk_save": 72.5
+  },
+  "Saudi Arabia": {
+    "attack": 68.0,
+    "midfield": 72.8,
+    "defense": 72.8,
+    "goalkeeping": 70,
+    "overall": 71.9,
+    "speed": 66.4,
+    "passing": 67.2,
+    "gk_save": 74.0
+  },
+  "Cameroon": {
+    "attack": 77.7,
+    "midfield": 75.2,
+    "defense": 76.2,
+    "goalkeeping": 70.0,
+    "overall": 76.6,
+    "speed": 74.7,
+    "passing": 64.4,
+    "gk_save": 70.0
+  },
+  "Ghana": {
+    "attack": 76.0,
+    "midfield": 78.2,
+    "defense": 75.5,
+    "goalkeeping": 74,
+    "overall": 76.7,
+    "speed": 81.6,
+    "passing": 68.0,
+    "gk_save": 74.0
+  },
+  "Algeria": {
+    "attack": 79.3,
+    "midfield": 70.8,
+    "defense": 74.0,
+    "goalkeeping": 74,
+    "overall": 76.2,
+    "speed": 73.9,
+    "passing": 67.4,
+    "gk_save": 53.0
+  },
+  "Tunisia": {
+    "attack": 72.3,
+    "midfield": 74.0,
+    "defense": 70.8,
+    "goalkeeping": 70.0,
+    "overall": 72.5,
+    "speed": 70.7,
+    "passing": 65.8,
+    "gk_save": 70.0
+  },
+  "Egypt": {
+    "attack": 78.7,
+    "midfield": 71.8,
+    "defense": 73.0,
+    "goalkeeping": 70.0,
+    "overall": 73.3,
+    "speed": 68.9,
+    "passing": 64.5,
+    "gk_save": 70.0
+  },
+  "Nigeria": {
+    "attack": 79.0,
+    "midfield": 79.2,
+    "defense": 74.7,
+    "goalkeeping": 74,
+    "overall": 78.0,
+    "speed": 77.1,
+    "passing": 65.0,
+    "gk_save": 74.5
+  },
+  "Ivory Coast": {
+    "attack": 79.7,
+    "midfield": 80.0,
+    "defense": 77.5,
+    "goalkeeping": 70.0,
+    "overall": 79.2,
+    "speed": 78.3,
+    "passing": 68.8,
+    "gk_save": 70.0
+  },
+  "Costa Rica": {
+    "attack": 69.7,
+    "midfield": 69.8,
+    "defense": 71.5,
+    "goalkeeping": 88,
+    "overall": 72.5,
+    "speed": 77.1,
+    "passing": 64.4,
+    "gk_save": 89.0
+  },
+  "Panama": {
+    "attack": 68.0,
+    "midfield": 70.5,
+    "defense": 69.8,
+    "goalkeeping": 75,
+    "overall": 70.5,
+    "speed": 70.1,
+    "passing": 59.2,
+    "gk_save": 77.5
+  },
+  "Jamaica": {
+    "attack": 75.3,
+    "midfield": 74.8,
+    "defense": 71.8,
+    "goalkeeping": 76,
+    "overall": 74.3,
+    "speed": 80.1,
+    "passing": 64.2,
+    "gk_save": 79.0
+  },
+  "Qatar": {
+    "attack": 70.0,
+    "midfield": 70.0,
+    "defense": 70.0,
+    "goalkeeping": 70.0,
+    "overall": 70.0,
+    "speed": 70.0,
+    "passing": 70.0,
+    "gk_save": 70.0
+  },
+  "Cabo Verde": {
+    "attack": 76.3,
+    "midfield": 69.8,
+    "defense": 69.5,
+    "goalkeeping": 62,
+    "overall": 73.0,
+    "speed": 77.1,
+    "passing": 58.4,
+    "gk_save": 66.5
+  },
+  "Congo DR": {
+    "attack": 74.7,
+    "midfield": 75.2,
+    "defense": 76.0,
+    "goalkeeping": 70.0,
+    "overall": 75.5,
+    "speed": 83.7,
+    "passing": 64.9,
+    "gk_save": 70.0
+  },
+  "Cura\u00e7ao": {
+    "attack": 67.7,
+    "midfield": 68.7,
+    "defense": 66.0,
+    "goalkeeping": 74,
+    "overall": 67.5,
+    "speed": 71.0,
+    "passing": 62.0,
+    "gk_save": 76.0
+  },
+  "Czechia": {
+    "attack": 77.7,
+    "midfield": 78.2,
+    "defense": 77.8,
+    "goalkeeping": 81,
+    "overall": 78.8,
+    "speed": 73.4,
+    "passing": 72.6,
+    "gk_save": 83.5
+  },
+  "Haiti": {
+    "attack": 66.5,
+    "midfield": 63.0,
+    "defense": 63.3,
+    "goalkeeping": 66,
+    "overall": 64.1,
+    "speed": 71.3,
+    "passing": 53.1,
+    "gk_save": 66.0
+  },
+  "Iraq": {
+    "attack": 70.0,
+    "midfield": 67.7,
+    "defense": 63.0,
+    "goalkeeping": 70.0,
+    "overall": 66.5,
+    "speed": 73.7,
+    "passing": 61.5,
+    "gk_save": 70.0
+  },
+  "Jordan": {
+    "attack": 60.0,
+    "midfield": 69.0,
+    "defense": 64.0,
+    "goalkeeping": 70.0,
+    "overall": 64.3,
+    "speed": 70.0,
+    "passing": 58.0,
+    "gk_save": 70.0
+  },
+  "New Zealand": {
+    "attack": 70.7,
+    "midfield": 69.2,
+    "defense": 70.2,
+    "goalkeeping": 68,
+    "overall": 70.5,
+    "speed": 76.0,
+    "passing": 62.8,
+    "gk_save": 71.0
+  },
+  "Norway": {
+    "attack": 79.7,
+    "midfield": 78.0,
+    "defense": 75.2,
+    "goalkeeping": 76,
+    "overall": 77.8,
+    "speed": 76.7,
+    "passing": 71.8,
+    "gk_save": 76.0
+  },
+  "Paraguay": {
+    "attack": 74.3,
+    "midfield": 76.2,
+    "defense": 74.2,
+    "goalkeeping": 70.0,
+    "overall": 75.2,
+    "speed": 66.7,
+    "passing": 66.4,
+    "gk_save": 70.0
+  },
+  "South Africa": {
+    "attack": 73.0,
+    "midfield": 70.5,
+    "defense": 69.8,
+    "goalkeeping": 71,
+    "overall": 71.3,
+    "speed": 76.0,
+    "passing": 59.2,
+    "gk_save": 72.0
+  },
+  "Uzbekistan": {
+    "attack": 71.0,
+    "midfield": 69.3,
+    "defense": 65.0,
+    "goalkeeping": 70.0,
+    "overall": 68.2,
+    "speed": 73.5,
+    "passing": 59.8,
+    "gk_save": 70.0
+  }
+}
